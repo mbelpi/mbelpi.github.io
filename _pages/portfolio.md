@@ -1,5 +1,5 @@
 ---
-permalink: /portfolio/
+permalink: /research/
 title: "Research"
 author_profile: true
 ---
@@ -35,7 +35,7 @@ Došek, T., Quiñón, A., & **Elías Pineda, M. B.** (2022). *Descentralización
 
 ## Conference Presentations (selected)
 
-- Latin American Studies Association (LASA) Congress: 2021 (Speaker, Virtual), 2022 (Speaker, Virtual), and 2024 (Session organizer and speaker, Bogotá, PUJ).
+- Latin American Studies Association (LASA) Congress: 2027 (Scheduled) (Speaker, Ciudad de México, UNAM), 2024 (Session organizer and speaker, Bogotá, PUJ), 2021 (Speaker, Virtual), 2022 (Speaker, Virtual).
 - National Congress of Political Science, Argentine Society of Political Analysis (SAAP): 2023 (Speaker, Buenos Aires, UCA).
 - International Seminar on Subnational Politics in Latin America: 2022 (Speaker, Lima, PUCP).
 
