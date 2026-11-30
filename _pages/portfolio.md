@@ -1,5 +1,5 @@
 ---
-permalink: /research/
+permalink: /portfolio/
 title: "Research"
 author_profile: true
 ---
