@@ -15,6 +15,6 @@ Fall 2026 | *Introduction to American Government and Politics* (Undergraduate le
 
 **Teaching Assistant, Department of Social Sciences, Pontificia Universidad Católica del Perú**, 2021–2024<br>
 
-Fall 2021, 2022, 2023 *Theories of Democracy* (Undergraduate level)<br>
+Fall 2021, 2022, 2023 | *Theories of Democracy* (Undergraduate level)<br>
 
-Spring 2022, 2023, 2024 *Theories of Democracy* (Undergraduate level)<br>
+Spring 2022, 2023, 2024 | *Theories of Democracy* (Undergraduate level)<br>
