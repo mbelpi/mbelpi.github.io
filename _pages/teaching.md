@@ -4,8 +4,7 @@ author_profile: true
 ---
 
 
-
-
+I have served as a Teaching Assistant for undergraduate Political Science courses at the Pontificia Universidad Católica del Perú (PUCP) and Cornell University since Fall 2021. 
 
 **Teaching Assistant, Department of Government, Cornell University**, 2026-2027<br>
 
